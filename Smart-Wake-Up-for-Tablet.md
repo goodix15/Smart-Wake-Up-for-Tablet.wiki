@@ -36,5 +36,5 @@ GT9271: Channel (DxS) is 32*30;
 Package (mm) is 8*8;
 Size is ≤10.1”;
 Points is 10.
-If you want to know more about Touchscreen Chip for Tablet Overview from Goodix, such as [capacitive touch controller](http://www.goodix.com/Products/touchscreen-chip-for-tablet/), NFC technology supplier, capacitive touch controller and many other touch screen controller, please feel free to contact us.
+If you want to know more about Touchscreen Chip for Tablet Overview from Goodix, such as [capacitive touch controller](http://www.goodix.com/Products/touchscreen-chip-for-tablet/), NFC technology supplier, [capacitive touch controller](http://www.goodix.com/Products/touchscreen-chip-for-tablet/) and many other touch screen controller, please feel free to contact us.
 
